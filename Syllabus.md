@@ -12,7 +12,7 @@ Location: Online, via Zoom and Slack
 Professor: Josh Corn          
 Course site: [https://github.com/entertainmenttechnology/Corn-MTEC1005-Fall2020](https://github.com/entertainmenttechnology/Corn-MTEC1005-Fall2020)         
 Slack: [https://MTEC1005-FA20-T.slack.com](https://MTEC1005-FA20-T.slack.com)        
-Email: [josh@doubletake.design](mailto:josh@doubletake.design)        
+Email: [JCorn@citytech.cuny.edu](mailto:JCorn@citytech.cuny.edu)        
 Office hours: Remotely, Tuesdays 2-3 PM + by appointment        
 Sign up for office hour time slots through the Calendly link: [https://calendly.com/mtec-1005](https://calendly.com/mtec-1005)        
 
