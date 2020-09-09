@@ -7,5 +7,4 @@ Here are details on the required [Arduino kit.](https://github.com/entertainment
 
 Here are some interesting [resources related to our class](https://github.com/entertainmenttechnology/Corn-MTEC1005-Fall2020/wiki/Resources).
 
-## Labs and Class Notes
-_Labs will be posted here after each class_
+Find the labs and class notes after each class [here](https://github.com/entertainmenttechnology/Corn-MTEC1005-Fall2020/wiki/Labs-and-Notes)
